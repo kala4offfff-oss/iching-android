@@ -7,7 +7,7 @@ plugins {
 
 android {
     namespace = "ru.iching.book"
-    compileSdk = 35
+    compileSdk = 36
     defaultConfig {
         applicationId = "ru.iching.book"
         minSdk = 26
